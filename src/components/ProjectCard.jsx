@@ -90,6 +90,21 @@ export default function ProjectCard({ project, index }) {
         />
       )}
 
+      {project.highlights?.length > 0 && (
+        <Stack direction="row" gap={0.75} sx={{ mb: 2, flexWrap: 'wrap' }}>
+          {project.highlights.map((highlight) => (
+            <Chip
+              key={highlight}
+              label={highlight}
+              size="small"
+              variant="outlined"
+              color="primary"
+              sx={{ borderColor: 'primary.main', bgcolor: 'transparent' }}
+            />
+          ))}
+        </Stack>
+      )}
+
       <Stack direction="row" gap={0.75} sx={{ mb: 2, flexWrap: 'wrap' }}>
         {project.stack.map((tech) => (
           <Chip key={tech} label={tech} size="small" variant="outlined" sx={{ borderColor: 'divider' }} />

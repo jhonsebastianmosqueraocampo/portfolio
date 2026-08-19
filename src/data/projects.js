@@ -26,12 +26,12 @@ export const projects = [
   {
     id: 'catalogo-carros',
     title: 'Catálogo de Carros',
-    subtitle: 'Catálogo con carrito de compras',
+    subtitle: 'Catálogo con carrito de compras y tests E2E',
     status: 'done',
-    stack: ['React', 'Material UI', 'React Router'],
+    stack: ['React', 'Material UI', 'React Router', 'Cypress'],
     description:
-      'Catálogo de vehículos con filtros por marca, precio y tipo, fichas técnicas detalladas, galería de imágenes por modelo y carrito de compras con checkout simulado.',
-    highlights: ['Filtros avanzados', 'Fichas técnicas', 'Carrito de compras', 'Checkout simulado'],
+      'Catálogo de vehículos con filtros por marca, precio y tipo, fichas técnicas detalladas, galería de imágenes por modelo y carrito de compras con checkout simulado. Cubierto con una suite de 19 pruebas E2E en Cypress (catálogo, filtros, detalle y flujo completo de carrito/checkout).',
+    highlights: ['Filtros avanzados', 'Fichas técnicas', 'Carrito de compras', '19 tests E2E con Cypress'],
     links: { repo: 'https://github.com/jhonsebastianmosqueraocampo/catalogo-carros', demo: 'https://catalogo-carros-indol.vercel.app/' },
   },
   {
