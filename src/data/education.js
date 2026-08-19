@@ -1,8 +1,16 @@
-export const education = {
-  degree: 'Ingeniería en Mecatrónica',
-  school: 'Universidad Militar Nueva Granada (UMNG)',
-  period: 'Jun 2014 – Dic 2020',
-}
+export const education = [
+  {
+    degree: 'Ingeniería en Mecatrónica',
+    school: 'Universidad Militar Nueva Granada (UMNG)',
+    period: 'Jun 2014 – Dic 2020',
+  },
+  {
+    degree: 'Maestría en Sistemas Informáticos',
+    school: 'Universidad Internacional de La Rioja (UNIR)',
+    period: 'Ene 2023 – Actual',
+    inProgress: true,
+  },
+]
 
 export const languages = [
   { name: 'Español', level: 'Nativo' },

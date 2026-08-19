@@ -31,13 +31,27 @@ export default function Education() {
               sx={{ p: 3, height: '100%', borderRadius: 3 }}
             >
               <SchoolRoundedIcon sx={{ color: 'primary.main', mb: 1.5 }} />
-              <Typography variant="h6" sx={{ fontWeight: 700, mb: 0.5 }}>
-                {education.degree}
+              <Typography variant="h6" sx={{ fontWeight: 700, mb: 1.5 }}>
+                Educación
               </Typography>
-              <Typography variant="body2" color="text.secondary" sx={{ mb: 1 }}>
-                {education.school}
-              </Typography>
-              <Chip label={education.period} size="small" />
+              <Stack spacing={2}>
+                {education.map((item) => (
+                  <Box key={item.degree}>
+                    <Typography variant="body1" sx={{ fontWeight: 700, mb: 0.25 }}>
+                      {item.degree}
+                    </Typography>
+                    <Typography variant="body2" color="text.secondary" sx={{ mb: 1 }}>
+                      {item.school}
+                    </Typography>
+                    <Chip
+                      label={item.period}
+                      size="small"
+                      color={item.inProgress ? 'primary' : 'default'}
+                      variant={item.inProgress ? 'filled' : 'outlined'}
+                    />
+                  </Box>
+                ))}
+              </Stack>
             </MotionPaper>
           </Grid>
 
