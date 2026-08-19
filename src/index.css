@@ -1,0 +1,36 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+}
+
+#root {
+  min-height: 100svh;
+}
+
+::selection {
+  background: #7C5CFF;
+  color: #ffffff;
+}
+
+/* thin scrollbar for a more crafted feel */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #7C5CFF66;
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #7C5CFF99;
+}
