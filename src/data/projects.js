@@ -32,7 +32,7 @@ export const projects = [
     description:
       'Catálogo de vehículos con filtros por marca, precio y tipo, fichas técnicas detalladas, galería de imágenes por modelo y carrito de compras con checkout simulado.',
     highlights: ['Filtros avanzados', 'Fichas técnicas', 'Carrito de compras', 'Checkout simulado'],
-    links: { repo: 'https://github.com/jhonsebastianmosqueraocampo', demo: 'https://catalogo-carros-indol.vercel.app/' },
+    links: { repo: 'https://github.com/jhonsebastianmosqueraocampo/catalogo-carros', demo: 'https://catalogo-carros-indol.vercel.app/' },
   },
   {
     id: 'jira-clone',
@@ -43,7 +43,7 @@ export const projects = [
     description:
       'Herramienta de gestión ágil con tablero Kanban (drag & drop), backlog de historias, sprints y detalle de tareas con estados y prioridades. Persiste el estado en localStorage.',
     highlights: ['Tablero Kanban', 'Backlog', 'Sprints'],
-    links: { repo: 'https://github.com/jhonsebastianmosqueraocampo', demo: 'https://jira-clone-psi-weld.vercel.app/' },
+    links: { repo: 'https://github.com/jhonsebastianmosqueraocampo/jira-clone', demo: 'https://jira-clone-psi-weld.vercel.app/' },
   },
   {
     id: 'geolocalizacion',
@@ -54,7 +54,7 @@ export const projects = [
     description:
       'App que solicita la ubicación del navegador, la muestra en un mapa interactivo (Leaflet/OpenStreetMap) y resuelve la dirección legible mediante geocodificación inversa. Incluye seguimiento en tiempo real y manejo de permisos denegados.',
     highlights: ['Geolocation API', 'Mapa interactivo', 'Geocodificación inversa'],
-    links: { repo: 'https://github.com/jhonsebastianmosqueraocampo', demo: 'https://geolocalizacion-sooty.vercel.app/' },
+    links: { repo: 'https://github.com/jhonsebastianmosqueraocampo/geolocalizacion', demo: 'https://geolocalizacion-sooty.vercel.app/' },
   },
   {
     id: 'disney-clone',
@@ -65,6 +65,6 @@ export const projects = [
     description:
       'Clon de una app de streaming con hero destacado, carruseles por franquicia, un catálogo de más de 35 títulos con filtros por nombre, tipo y género, modal de detalle y "Mi Lista" persistida en localStorage.',
     highlights: ['Carruseles por categoría', 'Filtros combinados', 'Mi Lista', 'Catálogo extenso'],
-    links: { repo: 'https://github.com/jhonsebastianmosqueraocampo', demo: 'https://disney-clone-gold.vercel.app/' },
+    links: { repo: 'https://github.com/jhonsebastianmosqueraocampo/disney-clone', demo: 'https://disney-clone-gold.vercel.app/' },
   },
 ]
