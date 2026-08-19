@@ -9,6 +9,7 @@ export const projects = [
     description:
       'App móvil para la visualización de contenido futbolístico, diseñada y desarrollada por mí de extremo a extremo: interfaz de usuario, consumo de datos/API y experiencia de navegación. Definí la arquitectura y el flujo completo de la aplicación, además de las pruebas manuales de las funcionalidades clave como parte de cada entrega.',
     highlights: ['App móvil completa', 'Arquitectura y flujo propios', 'Consumo de API', 'Contenido futbolístico'],
+    note: 'Próximamente en Play Store',
     links: { repo: 'https://github.com/jhonsebastianmosqueraocampo', demo: null },
   },
   {

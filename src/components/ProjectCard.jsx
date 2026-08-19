@@ -10,6 +10,7 @@ import LaunchRoundedIcon from '@mui/icons-material/LaunchRounded'
 import CheckCircleRoundedIcon from '@mui/icons-material/CheckCircleRounded'
 import ScheduleRoundedIcon from '@mui/icons-material/ScheduleRounded'
 import PhoneIphoneRoundedIcon from '@mui/icons-material/PhoneIphoneRounded'
+import ShopRoundedIcon from '@mui/icons-material/ShopRounded'
 
 const MotionPaper = motion.create(Paper)
 
@@ -77,6 +78,17 @@ export default function ProjectCard({ project, index }) {
       <Typography variant="body2" color="text.secondary" sx={{ mb: 2, lineHeight: 1.7, flexGrow: 1 }}>
         {project.description}
       </Typography>
+
+      {project.note && (
+        <Chip
+          size="small"
+          icon={<ShopRoundedIcon fontSize="small" />}
+          label={project.note}
+          color="secondary"
+          variant="outlined"
+          sx={{ mb: 2, alignSelf: 'flex-start', fontWeight: 600 }}
+        />
+      )}
 
       <Stack direction="row" gap={0.75} sx={{ mb: 2, flexWrap: 'wrap' }}>
         {project.stack.map((tech) => (
